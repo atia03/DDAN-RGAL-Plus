@@ -35,3 +35,9 @@ python run_complete_research.py verify
 
 3. Run `python run_complete_research.py train` for the initial full-model seed 42 run. The `full` mode schedules the complete study. New training outputs go to `outputs/research`, separate from the archived tables. A fresh clone starts without local training state.
 
+
+## Archived research materials
+
+The supplied paper archive is organized into [figures](figures), [figure tables](data/figure_tables), [leaf manifests](data/leaf_manifests), [dataset metadata](data/metadata), [visualization scripts](visualization) and [archived records](results/archived). These materials were imported separately from the 28 training histories summarized above. Their relationship to individual runs has not been verified.
+
+The [file map](docs/archive_file_map.csv) lists original and current paths. Scripts retain their original code and may refer to earlier filenames or local directories.

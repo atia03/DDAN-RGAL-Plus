@@ -1,9 +1,6 @@
 ﻿# DDAN-RGAL+ · Cross-domain plant disease recognition
 
-**Full release preview** · [Current release](README.md) · [Run summaries](results/summary.csv) · [Data splits](datasets/splits/fixed42) · [Training configuration](configs/research.yaml)
 
-> [!IMPORTANT]
-> This page previews the complete research release. The published snapshot covers **28 of 67 planned training runs**. Raw images, trained weights, ONNX binaries and verified held-out scores are not included. Entries marked **Pending** describe the intended release.
 
 DDAN-RGAL+ studies whether a leaf classifier trained on labeled source images can transfer to field photographs with different backgrounds, lighting and leaf positions. It groups images into five categories **Rust**, **Blight**, **Mildew**, **Spot** and **Healthy**. The central comparison is between a source-only classifier and a classifier that also learns from target-domain images.
 
@@ -15,9 +12,8 @@ DDAN-RGAL+ studies whether a leaf classifier trained on labeled source images ca
 | --- | --- | --- |
 | Research implementation | Model, training loop, adaptation modules and evaluation | [Source](src) · [Training](training) · [Evaluation](evaluation) |
 | Dataset specification | Relative paths, image hashes, split assignments and label mapping | [Fixed splits](datasets/splits/fixed42) |
-| Training records | Per-epoch metrics, selected epochs and checkpoint hashes | [28 run summaries](results/summary.csv) |
 | Image collections | Original images and redistribution terms for each source | [Acquisition scripts](scripts/data/download) · images obtained separately |
-| PyTorch model | Selected weights, model configuration and checksum | Pending |
+| PyTorch model | Selected weights, model configuration and checksum | |
 | CPU inference | FP32 and INT8 ONNX files, parity tests and latency report | Pending · [Export implementation](deployment/export_cpu.py) |
 | Final benchmark | Held-out predictions, per-class scores and seed-level comparisons | Pending |
 

@@ -1,0 +1,4 @@
+﻿Sample,Image,Dataset,Ground_Truth_Class,Selected_Foliage_Masks,Necrotic_Candidate_Regions,Yellow_Candidate_Regions,Leaf_Pixels,Necrotic_Pixels,Yellow_Pixels,Necrotic_Area_Percent,Yellow_Area_Percent,Leaf_Coverage_Percent
+2,PlantDoc/Diseased/15.jpg,PlantDoc,Diseased,20,3,11,303869,11802,8783,3.884,2.89,63.306
+3,PlantDoc/Diseased/04.jpg,PlantDoc,Diseased,12,7,31,169675,77461,56084,45.653,33.054,11.271
+5,PlantDoc/Healthy/11.jpg,PlantDoc,Healthy,20,29,44,199029,43006,118685,21.608,59.632,25.308

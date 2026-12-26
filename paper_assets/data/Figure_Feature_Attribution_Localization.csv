@@ -1,0 +1,4 @@
+﻿sample,image,foliage_receptive_px,salient_feature_px,active_focal_clusters,attribution_coverage_pct,spatial_activation_share
+1,PlantDoc/Healthy/03.jpg,78916,0,0,0.0,0.0
+2,PlantVillage/Diseased/19.jpg,145581,21811,11,14.982037491156126,6.058611111111111
+3,PlantDoc/Diseased/10.jpg,110993,152116,7,137.05008423954663,42.254444444444445

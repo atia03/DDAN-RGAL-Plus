@@ -1,0 +1,4 @@
+﻿sample,image,seed,green_px,candidate_px,contours_gt80,infection_ratio,candidate_frame_pct
+1,PlantVillage/Healthy/07.jpg,42,102183,0,0,0.0,0.0
+2,PlantDoc/Diseased/15.jpg,42,333044,51220,13,15.37934927517085,14.227777777777778
+3,PlantDoc/Diseased/04.jpg,42,137693,66092,5,47.99953519786772,18.358888888888888

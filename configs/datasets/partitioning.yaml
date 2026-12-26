@@ -1,0 +1,27 @@
+seed: 42
+source_ratios:
+- 0.8
+- 0.1
+- 0.1
+cv_folds: 5
+cv_population: source_train and source_validation only
+field_holdouts:
+- tomato
+- corn
+- pumpkin
+target_validation: Cucumber healthy plus one of five PlantDoc training group folds
+benchmark: Clean original PlantDoc test
+grouping: Connected components of nonaugmented pHash <=4 candidates, SHA256 matches,
+  PlantDoc basename and known class-specific PlantVillage leaf IDs
+leaf_map: https://github.com/spMohanty/PlantVillage-Dataset/blob/7f7ecc7e1eaca78107e3affe7cb5abd9427e139a/leaf-map.json
+duplicate_rule: pHash distance <=4 plus 128px grayscale SSIM >=0.97 and color MAE
+  <=5, or identical SHA256
+sizes:
+  excluded: 51712
+  source_train: 25192
+  field_test: 3212
+  source_validation: 3150
+  source_test: 3149
+  target_adaptation: 1106
+  target_validation: 414
+  plantdoc_benchmark: 74

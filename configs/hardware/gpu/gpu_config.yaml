@@ -1,0 +1,9 @@
+available: true
+capability:
+- 8
+- 6
+free_bytes: 7399800832
+name: NVIDIA GeForce RTX 3070 Ti Laptop GPU
+runtime: '12.8'
+total_bytes: 8589410304
+

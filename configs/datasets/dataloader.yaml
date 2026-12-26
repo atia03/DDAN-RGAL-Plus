@@ -1,0 +1,12 @@
+batch_size: 64
+num_workers: 2
+prefetch_factor: 1
+seed: 42
+weighted_sampling_default: false
+sampler_allowed:
+- source_train
+adaptation_columns:
+- sample_id
+- path
+pairing: stop at shorter loader
+drop_last: false

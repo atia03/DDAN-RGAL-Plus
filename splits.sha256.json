@@ -1,0 +1,10 @@
+{
+    "source_train":  "a94d446bd32b2adbe65902603cb1b1f1c3d4305941beedd4093af3b338b6c1c4",
+    "source_validation":  "3c023fd8b7b2ce8c817b0c2357e4101a79a48906942ad92ba80ea378c25527ff",
+    "target_adaptation":  "43e93911da437f17da381aa72d67ed4e7c7fafe908c4babe131afe819fe75fb3",
+    "target_validation":  "28380a64f991d227d85fda69a392a9e8e3c450f8a9fbf39ad67f9006fb5a040c",
+    "source_test":  "b9f4abc5580f92df7fe0dfefde051f7c5fb1dc2cdb852a265e8ef047c75ea9ee",
+    "field_test":  "2cb07bed0266701eb3e9287220963ebe0bd6496ad585788b2a15dd94d45622eb",
+    "plantdoc_benchmark":  "44d1e18c6c11be72213f97cede03a5790590352754dbc5362574f27c4743f5d0",
+    "class_weights":  "464fa803633b418ccbfd0d1ddf5bd11ed60f4b714d2a3f0d62867e3fe6adb629"
+}

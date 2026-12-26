@@ -1,0 +1,10 @@
+logical: 20
+model: 12th Gen Intel(R) Core(TM) i9-12900H
+physical: 14
+ram:
+  available: 14497427456
+  free: 14497427456
+  percent: 57.3
+  total: 33988288512
+  used: 19490861056
+

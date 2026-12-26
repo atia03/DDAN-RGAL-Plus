@@ -1,0 +1,79 @@
+repository: https://github.com/pratikkayal/PlantDoc-Dataset
+download: https://codeload.github.com/pratikkayal/PlantDoc-Dataset/zip/refs/heads/master
+retrieval: GitHub codeload partial plus Git blob fetch. Local ZIP snapshot verified
+  by Git object ID.
+revision_url: https://github.com/pratikkayal/PlantDoc-Dataset/tree/5467f6012d78d1c446145d5f582da6096f852ae8
+archive_path: datasets/metadata/source_registry/plantdoc.zip
+commit: 5467f6012d78d1c446145d5f582da6096f852ae8
+subset: classification repository
+files: 2578
+archive_sha256: 9a07c072985723f15513d16ede4d425f89cc5b3e9e4d5b77648667c99f77325f
+archive_bytes: 997589959
+acquired_utc: '2026-12-13T19:42:58Z'
+raw_path: datasets/raw/plantdoc
+license: CC BY 4.0
+license_source: https://github.com/pratikkayal/PlantDoc-Dataset/blob/5467f6012d78d1c446145d5f582da6096f852ae8/LICENSE.txt
+metadata:
+  LICENSE.txt: 95df2e9564862e51d69683a899b6dcc8218d577057bdf67322880769ff85f29e
+  PlantDoc_Examples.png: 017a27b1a27be4e1582551749553aeb72cf0272e986670e2e6836209447982a8
+  README.md: e7853bccf8dffc20e7f10def12aa6adfe23358ee351a285a4ccb776db7456abd
+alias_manifest: datasets/metadata/source_registry/plantdoc_aliases.json
+edition: Cropped-PlantDoc classification. Includes README, license and example montage
+  outside image counts.
+verified_archive_members: 2581
+windows_aliases: 99
+source: https://github.com/pratikkayal/PlantDoc-Dataset/tree/5467f6012d78d1c446145d5f582da6096f852ae8
+publication: https://arxiv.org/abs/1911.10317
+authors: Singh et al.
+conditions: Internet-sourced classification crops
+augmentation_flagged: 0
+unflagged: 2578
+eligible: 922
+labels:
+- Apple Scab Leaf
+- Apple leaf
+- Apple rust leaf
+- Bell_pepper leaf
+- Bell_pepper leaf spot
+- Blueberry leaf
+- Cherry leaf
+- Corn Gray leaf spot
+- Corn leaf blight
+- Corn rust leaf
+- Peach leaf
+- Potato leaf early blight
+- Potato leaf late blight
+- Raspberry leaf
+- Soyabean leaf
+- Squash Powdery mildew leaf
+- Strawberry leaf
+- Tomato Early blight leaf
+- Tomato Septoria leaf spot
+- Tomato leaf
+- Tomato leaf bacterial spot
+- Tomato leaf late blight
+- Tomato leaf mosaic virus
+- Tomato leaf yellow virus
+- Tomato mold leaf
+- Tomato two spotted spider mites leaf
+- grape leaf
+- grape leaf black rot
+partitions:
+  excluded: 1656
+  target_adaptation: 678
+  target_validation: 170
+  plantdoc_benchmark: 74
+crop_groups:
+- apple
+- blueberry
+- cherry
+- corn
+- grape
+- peach
+- pepper
+- potato
+- raspberry
+- soybean
+- squash
+- strawberry
+- tomato

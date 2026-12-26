@@ -1,0 +1,112 @@
+dataset,label,crop,category,decision,reason
+plantdoc,Apple Scab Leaf,apple,,exclude,No explicit match to manuscript categories
+plantdoc,Apple leaf,apple,,ambiguous,Crop only. Verify health and background
+plantdoc,Apple rust leaf,apple,Rust,include,Explicit disease family. Preserve host and subtype
+plantdoc,Bell_pepper leaf,pepper,,ambiguous,Crop only. Verify health and background
+plantdoc,Bell_pepper leaf spot,pepper,,ambiguous,Unspecified or different subtype. Review scope
+plantdoc,Blueberry leaf,blueberry,,ambiguous,Crop only. Verify health and background
+plantdoc,Cherry leaf,cherry,,ambiguous,Crop only. Verify health and background
+plantdoc,Corn Gray leaf spot,corn,,ambiguous,Unspecified or different subtype. Review scope
+plantdoc,Corn leaf blight,corn,,ambiguous,Unspecified or different subtype. Review scope
+plantdoc,Corn rust leaf,corn,Rust,include,Explicit disease family. Preserve host and subtype
+plantdoc,Peach leaf,peach,,ambiguous,Crop only. Verify health and background
+plantdoc,Potato leaf early blight,potato,Blight,include,Explicit disease family. Preserve host and subtype
+plantdoc,Potato leaf late blight,potato,Blight,include,Explicit disease family. Preserve host and subtype
+plantdoc,Raspberry leaf,raspberry,,ambiguous,Crop only. Verify health and background
+plantdoc,Soyabean leaf,soybean,,ambiguous,Crop only. Verify health and background
+plantdoc,Squash Powdery mildew leaf,squash,Mildew,include,Explicit disease family. Preserve host and subtype
+plantdoc,Strawberry leaf,strawberry,,ambiguous,Crop only. Verify health and background
+plantdoc,Tomato Early blight leaf,tomato,Blight,include,Explicit disease family. Preserve host and subtype
+plantdoc,Tomato Septoria leaf spot,tomato,Spot,include,Explicit disease family. Preserve host and subtype
+plantdoc,Tomato leaf,tomato,,ambiguous,Crop only. Verify health and background
+plantdoc,Tomato leaf bacterial spot,tomato,Spot,include,Explicit disease family. Preserve host and subtype
+plantdoc,Tomato leaf late blight,tomato,Blight,include,Explicit disease family. Preserve host and subtype
+plantdoc,Tomato leaf mosaic virus,tomato,,exclude,No explicit match to manuscript categories
+plantdoc,Tomato leaf yellow virus,tomato,,exclude,No explicit match to manuscript categories
+plantdoc,Tomato mold leaf,tomato,,exclude,No explicit match to manuscript categories
+plantdoc,Tomato two spotted spider mites leaf,tomato,,exclude,No explicit match to manuscript categories
+plantdoc,grape leaf,grape,,ambiguous,Crop only. Verify health and background
+plantdoc,grape leaf black rot,grape,,exclude,No explicit match to manuscript categories
+plantvillage,Apple___Apple_scab,apple,,exclude,No explicit match to manuscript categories
+plantvillage,Apple___Black_rot,apple,,exclude,No explicit match to manuscript categories
+plantvillage,Apple___Cedar_apple_rust,apple,Rust,include,Explicit disease family. Preserve host and subtype
+plantvillage,Apple___healthy,apple,Healthy,include,Explicit healthy label. Background unknown
+plantvillage,Blueberry___healthy,blueberry,Healthy,include,Explicit healthy label. Background unknown
+plantvillage,Cherry_(including_sour)___Powdery_mildew,cherry,Mildew,include,Explicit disease family. Preserve host and subtype
+plantvillage,Cherry_(including_sour)___healthy,cherry,Healthy,include,Explicit healthy label. Background unknown
+plantvillage,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,corn,,ambiguous,Unspecified or different subtype. Review scope
+plantvillage,Corn_(maize)___Common_rust_,corn,Rust,include,Explicit disease family. Preserve host and subtype
+plantvillage,Corn_(maize)___Northern_Leaf_Blight,corn,,ambiguous,Unspecified or different subtype. Review scope
+plantvillage,Corn_(maize)___healthy,corn,Healthy,include,Explicit healthy label. Background unknown
+plantvillage,Grape___Black_rot,grape,,exclude,No explicit match to manuscript categories
+plantvillage,Grape___Esca_(Black_Measles),grape,,exclude,No explicit match to manuscript categories
+plantvillage,Grape___Leaf_blight_(Isariopsis_Leaf_Spot),grape,,ambiguous,Unspecified or different subtype. Review scope
+plantvillage,Grape___healthy,grape,Healthy,include,Explicit healthy label. Background unknown
+plantvillage,Orange___Haunglongbing_(Citrus_greening),orange,,exclude,No explicit match to manuscript categories
+plantvillage,Peach___Bacterial_spot,peach,Spot,include,Explicit disease family. Preserve host and subtype
+plantvillage,Peach___healthy,peach,Healthy,include,Explicit healthy label. Background unknown
+plantvillage,"Pepper,_bell___Bacterial_spot",pepper,Spot,include,Explicit disease family. Preserve host and subtype
+plantvillage,"Pepper,_bell___healthy",pepper,Healthy,include,Explicit healthy label. Background unknown
+plantvillage,Potato___Early_blight,potato,Blight,include,Explicit disease family. Preserve host and subtype
+plantvillage,Potato___Late_blight,potato,Blight,include,Explicit disease family. Preserve host and subtype
+plantvillage,Potato___healthy,potato,Healthy,include,Explicit healthy label. Background unknown
+plantvillage,Raspberry___healthy,raspberry,Healthy,include,Explicit healthy label. Background unknown
+plantvillage,Soybean___healthy,soybean,Healthy,include,Explicit healthy label. Background unknown
+plantvillage,Squash___Powdery_mildew,squash,Mildew,include,Explicit disease family. Preserve host and subtype
+plantvillage,Strawberry___Leaf_scorch,strawberry,,exclude,No explicit match to manuscript categories
+plantvillage,Strawberry___healthy,strawberry,Healthy,include,Explicit healthy label. Background unknown
+plantvillage,Tomato___Bacterial_spot,tomato,Spot,include,Explicit disease family. Preserve host and subtype
+plantvillage,Tomato___Early_blight,tomato,Blight,include,Explicit disease family. Preserve host and subtype
+plantvillage,Tomato___Late_blight,tomato,Blight,include,Explicit disease family. Preserve host and subtype
+plantvillage,Tomato___Leaf_Mold,tomato,,exclude,No explicit match to manuscript categories
+plantvillage,Tomato___Septoria_leaf_spot,tomato,Spot,include,Explicit disease family. Preserve host and subtype
+plantvillage,Tomato___Spider_mites Two-spotted_spider_mite,tomato,,exclude,No explicit match to manuscript categories
+plantvillage,Tomato___Target_Spot,tomato,,ambiguous,Target spot is distinct from bacterial and Septoria spot
+plantvillage,Tomato___Tomato_Yellow_Leaf_Curl_Virus,tomato,,exclude,No explicit match to manuscript categories
+plantvillage,Tomato___Tomato_mosaic_virus,tomato,,exclude,No explicit match to manuscript categories
+plantvillage,Tomato___healthy,tomato,Healthy,include,Explicit healthy label. Background unknown
+nazirpur,Bacterial_Spot,tomato,Spot,include,Explicit release label. Cohort restrictions apply separately.
+nazirpur,Blight_Leaf,tomato,,ambiguous,Unspecified blight. Cannot infer early or late.
+nazirpur,Fusarium_Wilt,tomato,,exclude,Unrelated condition or fruit rather than leaf
+nazirpur,Leaf_Curl,tomato,,exclude,Unrelated condition or fruit rather than leaf
+nazirpur,Mosaic_Virus,tomato,,exclude,Unrelated condition or fruit rather than leaf
+nazirpur,Septoria_Leaf_Spot,tomato,Spot,include,Explicit release label. Cohort restrictions apply separately.
+nazirpur,Shot_Hole_Disease,tomato,,exclude,Unrelated condition or fruit rather than leaf
+nazirpur,Yellow_Leaf,tomato,,exclude,Unrelated condition or fruit rather than leaf
+nazirpur,Disease_Free,tomato,Healthy,include,Explicit release label. Cohort restrictions apply separately.
+cucumber,Healthy leaves,cucumber,Healthy,include,Explicit release label. Cohort restrictions apply separately.
+cucumber,Leaves with disease,cucumber,,ambiguous,Abnormality or damage without named disease
+corn,Common_rust,corn,Rust,include,Explicit release label. Cohort restrictions apply separately.
+corn,Healthy,corn,Healthy,include,Explicit release label. Cohort restrictions apply separately.
+corn,Gray_leaf_spot,corn,,ambiguous,Gray leaf spot outside specified subtypes
+corn,Bacterial Leaf Streak,corn,,exclude,Unrelated condition or fruit rather than leaf
+corn,Maize Chlorotic Mottle Virus,corn,,exclude,Unrelated condition or fruit rather than leaf
+tomato,Bushy Stunt Virus,tomato,,exclude,Unrelated condition or fruit rather than leaf
+tomato,Early Blight Leaf,tomato,Blight,include,Explicit release label. Cohort restrictions apply separately.
+tomato,Healthy Fruits,tomato,,exclude,Unrelated condition or fruit rather than leaf
+tomato,Healthy Leaf,tomato,Healthy,include,Explicit release label. Cohort restrictions apply separately.
+tomato,Late Blight leaf,tomato,Blight,include,Explicit release label. Cohort restrictions apply separately.
+tomato,Leaf Curl Virus,tomato,,exclude,Unrelated condition or fruit rather than leaf
+tomato,Target Spot Fruits,tomato,,exclude,Unrelated condition or fruit rather than leaf
+pumpkin,Bacterial Leaf Spot,pumpkin,Spot,include,Explicit release label. Cohort restrictions apply separately.
+pumpkin,Mosaic Virus,pumpkin,,exclude,Unrelated condition or fruit rather than leaf
+pumpkin,Healthy Leaf,pumpkin,Healthy,include,Explicit release label. Cohort restrictions apply separately.
+pumpkin,Downy Mildew,pumpkin,Mildew,include,Explicit release label. Cohort restrictions apply separately.
+pumpkin,Powdery Mildew,pumpkin,Mildew,include,Explicit release label. Cohort restrictions apply separately.
+pakistan,Tomato_Early_Blight,tomato,Blight,include,Explicit release label. Cohort restrictions apply separately.
+pakistan,Tomato_Early_blight_leaf,tomato,Blight,include,Explicit release label. Cohort restrictions apply separately.
+pakistan,Tomato_Healthy,tomato,Healthy,include,Explicit release label. Cohort restrictions apply separately.
+pakistan,Tomato_Healthy_leaf,tomato,Healthy,include,Explicit release label. Cohort restrictions apply separately.
+pakistan,Tomato_Septoria_leaf_spot,tomato,Spot,include,Explicit release label. Cohort restrictions apply separately.
+pakistan,Tomato_septora_leaf_spot,tomato,Spot,include,Explicit release label. Cohort restrictions apply separately.
+pakistan,Tomato_leaf_late_blight,tomato,Blight,include,Explicit release label. Cohort restrictions apply separately.
+pakistan,Tomato_leaf_yellow_curl_virus,tomato,,exclude,Unrelated condition or fruit rather than leaf
+pakistan,Tomato_mold_leaf,tomato,,exclude,Unrelated condition or fruit rather than leaf
+wheat,diseased,wheat,Rust,include,"WheatLeafRust experimental control or disease arm, masked and excluded"
+wheat,control,wheat,Healthy,include,"WheatLeafRust experimental control or disease arm, masked and excluded"
+potato,Healthy,potato,Healthy,include,Explicit release label. Cohort restrictions apply separately.
+potato,Fungal Late Blight,potato,Blight,include,Explicit release label. Cohort restrictions apply separately.
+potato,Bacterial Soft Rot,potato,,exclude,Unrelated condition or fruit rather than leaf
+potato,Viral Leaf Roll,potato,,exclude,Unrelated condition or fruit rather than leaf
+potato,Viral PVX,potato,,exclude,Unrelated condition or fruit rather than leaf
+potato,Viral PVY,potato,,exclude,Unrelated condition or fruit rather than leaf

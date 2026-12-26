@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+.env*
+.vscode/
+artifacts/
+checkpoints/
+datasets/*
+!datasets/splits/
+outputs/
+reports/
+logs/
+*.zip
+*.pt
+*.pth
+*.onnx

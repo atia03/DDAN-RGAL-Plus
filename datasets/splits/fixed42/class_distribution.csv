@@ -1,0 +1,9 @@
+partition,Rust,Blight,Mildew,Spot,Healthy
+excluded,369,3095,3940,3706,5029
+field_test,129,991,469,202,1421
+plantdoc_benchmark,20,29,6,19,0
+source_test,147,490,289,719,1504
+source_train,1173,3921,2309,5754,12035
+source_validation,147,490,289,719,1505
+target_adaptation,147,274,98,314,273
+target_validation,37,64,25,44,244

@@ -1,0 +1,20 @@
+partitions:
+- source_train
+- target_adaptation
+degrees:
+- -30
+- 30
+horizontal_flip: 0.5
+brightness: 0.2
+contrast: 0.2
+blur_kernel:
+- 3
+- 3
+sigma:
+- 0.1
+- 2.0
+blur_probability: 1.0
+erase_probability: 0.25
+erase_scale:
+- 0.02
+- 0.2

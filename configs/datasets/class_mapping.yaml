@@ -1,0 +1,673 @@
+indices:
+  0: Rust
+  1: Blight
+  2: Mildew
+  3: Spot
+  4: Healthy
+decisions:
+- dataset: plantdoc
+  label: Apple Scab Leaf
+  crop: apple
+  category: ''
+  decision: exclude
+  reason: No explicit match to manuscript categories
+- dataset: plantdoc
+  label: Apple leaf
+  crop: apple
+  category: ''
+  decision: ambiguous
+  reason: Crop only. Verify health and background
+- dataset: plantdoc
+  label: Apple rust leaf
+  crop: apple
+  category: Rust
+  decision: include
+  reason: Explicit disease family. Preserve host and subtype
+- dataset: plantdoc
+  label: Bell_pepper leaf
+  crop: pepper
+  category: ''
+  decision: ambiguous
+  reason: Crop only. Verify health and background
+- dataset: plantdoc
+  label: Bell_pepper leaf spot
+  crop: pepper
+  category: ''
+  decision: ambiguous
+  reason: Unspecified or different subtype. Review scope
+- dataset: plantdoc
+  label: Blueberry leaf
+  crop: blueberry
+  category: ''
+  decision: ambiguous
+  reason: Crop only. Verify health and background
+- dataset: plantdoc
+  label: Cherry leaf
+  crop: cherry
+  category: ''
+  decision: ambiguous
+  reason: Crop only. Verify health and background
+- dataset: plantdoc
+  label: Corn Gray leaf spot
+  crop: corn
+  category: ''
+  decision: ambiguous
+  reason: Unspecified or different subtype. Review scope
+- dataset: plantdoc
+  label: Corn leaf blight
+  crop: corn
+  category: ''
+  decision: ambiguous
+  reason: Unspecified or different subtype. Review scope
+- dataset: plantdoc
+  label: Corn rust leaf
+  crop: corn
+  category: Rust
+  decision: include
+  reason: Explicit disease family. Preserve host and subtype
+- dataset: plantdoc
+  label: Peach leaf
+  crop: peach
+  category: ''
+  decision: ambiguous
+  reason: Crop only. Verify health and background
+- dataset: plantdoc
+  label: Potato leaf early blight
+  crop: potato
+  category: Blight
+  decision: include
+  reason: Explicit disease family. Preserve host and subtype
+- dataset: plantdoc
+  label: Potato leaf late blight
+  crop: potato
+  category: Blight
+  decision: include
+  reason: Explicit disease family. Preserve host and subtype
+- dataset: plantdoc
+  label: Raspberry leaf
+  crop: raspberry
+  category: ''
+  decision: ambiguous
+  reason: Crop only. Verify health and background
+- dataset: plantdoc
+  label: Soyabean leaf
+  crop: soybean
+  category: ''
+  decision: ambiguous
+  reason: Crop only. Verify health and background
+- dataset: plantdoc
+  label: Squash Powdery mildew leaf
+  crop: squash
+  category: Mildew
+  decision: include
+  reason: Explicit disease family. Preserve host and subtype
+- dataset: plantdoc
+  label: Strawberry leaf
+  crop: strawberry
+  category: ''
+  decision: ambiguous
+  reason: Crop only. Verify health and background
+- dataset: plantdoc
+  label: Tomato Early blight leaf
+  crop: tomato
+  category: Blight
+  decision: include
+  reason: Explicit disease family. Preserve host and subtype
+- dataset: plantdoc
+  label: Tomato Septoria leaf spot
+  crop: tomato
+  category: Spot
+  decision: include
+  reason: Explicit disease family. Preserve host and subtype
+- dataset: plantdoc
+  label: Tomato leaf
+  crop: tomato
+  category: ''
+  decision: ambiguous
+  reason: Crop only. Verify health and background
+- dataset: plantdoc
+  label: Tomato leaf bacterial spot
+  crop: tomato
+  category: Spot
+  decision: include
+  reason: Explicit disease family. Preserve host and subtype
+- dataset: plantdoc
+  label: Tomato leaf late blight
+  crop: tomato
+  category: Blight
+  decision: include
+  reason: Explicit disease family. Preserve host and subtype
+- dataset: plantdoc
+  label: Tomato leaf mosaic virus
+  crop: tomato
+  category: ''
+  decision: exclude
+  reason: No explicit match to manuscript categories
+- dataset: plantdoc
+  label: Tomato leaf yellow virus
+  crop: tomato
+  category: ''
+  decision: exclude
+  reason: No explicit match to manuscript categories
+- dataset: plantdoc
+  label: Tomato mold leaf
+  crop: tomato
+  category: ''
+  decision: exclude
+  reason: No explicit match to manuscript categories
+- dataset: plantdoc
+  label: Tomato two spotted spider mites leaf
+  crop: tomato
+  category: ''
+  decision: exclude
+  reason: No explicit match to manuscript categories
+- dataset: plantdoc
+  label: grape leaf
+  crop: grape
+  category: ''
+  decision: ambiguous
+  reason: Crop only. Verify health and background
+- dataset: plantdoc
+  label: grape leaf black rot
+  crop: grape
+  category: ''
+  decision: exclude
+  reason: No explicit match to manuscript categories
+- dataset: plantvillage
+  label: Apple___Apple_scab
+  crop: apple
+  category: ''
+  decision: exclude
+  reason: No explicit match to manuscript categories
+- dataset: plantvillage
+  label: Apple___Black_rot
+  crop: apple
+  category: ''
+  decision: exclude
+  reason: No explicit match to manuscript categories
+- dataset: plantvillage
+  label: Apple___Cedar_apple_rust
+  crop: apple
+  category: Rust
+  decision: include
+  reason: Explicit disease family. Preserve host and subtype
+- dataset: plantvillage
+  label: Apple___healthy
+  crop: apple
+  category: Healthy
+  decision: include
+  reason: Explicit healthy label. Background unknown
+- dataset: plantvillage
+  label: Blueberry___healthy
+  crop: blueberry
+  category: Healthy
+  decision: include
+  reason: Explicit healthy label. Background unknown
+- dataset: plantvillage
+  label: Cherry_(including_sour)___Powdery_mildew
+  crop: cherry
+  category: Mildew
+  decision: include
+  reason: Explicit disease family. Preserve host and subtype
+- dataset: plantvillage
+  label: Cherry_(including_sour)___healthy
+  crop: cherry
+  category: Healthy
+  decision: include
+  reason: Explicit healthy label. Background unknown
+- dataset: plantvillage
+  label: Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot
+  crop: corn
+  category: ''
+  decision: ambiguous
+  reason: Unspecified or different subtype. Review scope
+- dataset: plantvillage
+  label: Corn_(maize)___Common_rust_
+  crop: corn
+  category: Rust
+  decision: include
+  reason: Explicit disease family. Preserve host and subtype
+- dataset: plantvillage
+  label: Corn_(maize)___Northern_Leaf_Blight
+  crop: corn
+  category: ''
+  decision: ambiguous
+  reason: Unspecified or different subtype. Review scope
+- dataset: plantvillage
+  label: Corn_(maize)___healthy
+  crop: corn
+  category: Healthy
+  decision: include
+  reason: Explicit healthy label. Background unknown
+- dataset: plantvillage
+  label: Grape___Black_rot
+  crop: grape
+  category: ''
+  decision: exclude
+  reason: No explicit match to manuscript categories
+- dataset: plantvillage
+  label: Grape___Esca_(Black_Measles)
+  crop: grape
+  category: ''
+  decision: exclude
+  reason: No explicit match to manuscript categories
+- dataset: plantvillage
+  label: Grape___Leaf_blight_(Isariopsis_Leaf_Spot)
+  crop: grape
+  category: ''
+  decision: ambiguous
+  reason: Unspecified or different subtype. Review scope
+- dataset: plantvillage
+  label: Grape___healthy
+  crop: grape
+  category: Healthy
+  decision: include
+  reason: Explicit healthy label. Background unknown
+- dataset: plantvillage
+  label: Orange___Haunglongbing_(Citrus_greening)
+  crop: orange
+  category: ''
+  decision: exclude
+  reason: No explicit match to manuscript categories
+- dataset: plantvillage
+  label: Peach___Bacterial_spot
+  crop: peach
+  category: Spot
+  decision: include
+  reason: Explicit disease family. Preserve host and subtype
+- dataset: plantvillage
+  label: Peach___healthy
+  crop: peach
+  category: Healthy
+  decision: include
+  reason: Explicit healthy label. Background unknown
+- dataset: plantvillage
+  label: Pepper,_bell___Bacterial_spot
+  crop: pepper
+  category: Spot
+  decision: include
+  reason: Explicit disease family. Preserve host and subtype
+- dataset: plantvillage
+  label: Pepper,_bell___healthy
+  crop: pepper
+  category: Healthy
+  decision: include
+  reason: Explicit healthy label. Background unknown
+- dataset: plantvillage
+  label: Potato___Early_blight
+  crop: potato
+  category: Blight
+  decision: include
+  reason: Explicit disease family. Preserve host and subtype
+- dataset: plantvillage
+  label: Potato___Late_blight
+  crop: potato
+  category: Blight
+  decision: include
+  reason: Explicit disease family. Preserve host and subtype
+- dataset: plantvillage
+  label: Potato___healthy
+  crop: potato
+  category: Healthy
+  decision: include
+  reason: Explicit healthy label. Background unknown
+- dataset: plantvillage
+  label: Raspberry___healthy
+  crop: raspberry
+  category: Healthy
+  decision: include
+  reason: Explicit healthy label. Background unknown
+- dataset: plantvillage
+  label: Soybean___healthy
+  crop: soybean
+  category: Healthy
+  decision: include
+  reason: Explicit healthy label. Background unknown
+- dataset: plantvillage
+  label: Squash___Powdery_mildew
+  crop: squash
+  category: Mildew
+  decision: include
+  reason: Explicit disease family. Preserve host and subtype
+- dataset: plantvillage
+  label: Strawberry___Leaf_scorch
+  crop: strawberry
+  category: ''
+  decision: exclude
+  reason: No explicit match to manuscript categories
+- dataset: plantvillage
+  label: Strawberry___healthy
+  crop: strawberry
+  category: Healthy
+  decision: include
+  reason: Explicit healthy label. Background unknown
+- dataset: plantvillage
+  label: Tomato___Bacterial_spot
+  crop: tomato
+  category: Spot
+  decision: include
+  reason: Explicit disease family. Preserve host and subtype
+- dataset: plantvillage
+  label: Tomato___Early_blight
+  crop: tomato
+  category: Blight
+  decision: include
+  reason: Explicit disease family. Preserve host and subtype
+- dataset: plantvillage
+  label: Tomato___Late_blight
+  crop: tomato
+  category: Blight
+  decision: include
+  reason: Explicit disease family. Preserve host and subtype
+- dataset: plantvillage
+  label: Tomato___Leaf_Mold
+  crop: tomato
+  category: ''
+  decision: exclude
+  reason: No explicit match to manuscript categories
+- dataset: plantvillage
+  label: Tomato___Septoria_leaf_spot
+  crop: tomato
+  category: Spot
+  decision: include
+  reason: Explicit disease family. Preserve host and subtype
+- dataset: plantvillage
+  label: Tomato___Spider_mites Two-spotted_spider_mite
+  crop: tomato
+  category: ''
+  decision: exclude
+  reason: No explicit match to manuscript categories
+- dataset: plantvillage
+  label: Tomato___Target_Spot
+  crop: tomato
+  category: ''
+  decision: ambiguous
+  reason: Target spot is distinct from bacterial and Septoria spot
+- dataset: plantvillage
+  label: Tomato___Tomato_Yellow_Leaf_Curl_Virus
+  crop: tomato
+  category: ''
+  decision: exclude
+  reason: No explicit match to manuscript categories
+- dataset: plantvillage
+  label: Tomato___Tomato_mosaic_virus
+  crop: tomato
+  category: ''
+  decision: exclude
+  reason: No explicit match to manuscript categories
+- dataset: plantvillage
+  label: Tomato___healthy
+  crop: tomato
+  category: Healthy
+  decision: include
+  reason: Explicit healthy label. Background unknown
+- dataset: nazirpur
+  crop: tomato
+  label: Bacterial_Spot
+  decision: include
+  reason: Explicit release label. Cohort restrictions apply separately.
+  category: Spot
+- dataset: nazirpur
+  crop: tomato
+  label: Blight_Leaf
+  decision: ambiguous
+  reason: Unspecified blight. Cannot infer early or late.
+  category: ''
+- dataset: nazirpur
+  crop: tomato
+  label: Fusarium_Wilt
+  decision: exclude
+  reason: Unrelated condition or fruit rather than leaf
+  category: ''
+- dataset: nazirpur
+  crop: tomato
+  label: Leaf_Curl
+  decision: exclude
+  reason: Unrelated condition or fruit rather than leaf
+  category: ''
+- dataset: nazirpur
+  crop: tomato
+  label: Mosaic_Virus
+  decision: exclude
+  reason: Unrelated condition or fruit rather than leaf
+  category: ''
+- dataset: nazirpur
+  crop: tomato
+  label: Septoria_Leaf_Spot
+  decision: include
+  reason: Explicit release label. Cohort restrictions apply separately.
+  category: Spot
+- dataset: nazirpur
+  crop: tomato
+  label: Shot_Hole_Disease
+  decision: exclude
+  reason: Unrelated condition or fruit rather than leaf
+  category: ''
+- dataset: nazirpur
+  crop: tomato
+  label: Yellow_Leaf
+  decision: exclude
+  reason: Unrelated condition or fruit rather than leaf
+  category: ''
+- dataset: nazirpur
+  crop: tomato
+  label: Disease_Free
+  decision: include
+  reason: Explicit release label. Cohort restrictions apply separately.
+  category: Healthy
+- dataset: cucumber
+  crop: cucumber
+  label: Healthy leaves
+  decision: include
+  reason: Explicit release label. Cohort restrictions apply separately.
+  category: Healthy
+- dataset: cucumber
+  crop: cucumber
+  label: Leaves with disease
+  decision: ambiguous
+  reason: Abnormality or damage without named disease
+  category: ''
+- dataset: corn
+  crop: corn
+  label: Common_rust
+  decision: include
+  reason: Explicit release label. Cohort restrictions apply separately.
+  category: Rust
+- dataset: corn
+  crop: corn
+  label: Healthy
+  decision: include
+  reason: Explicit release label. Cohort restrictions apply separately.
+  category: Healthy
+- dataset: corn
+  crop: corn
+  label: Gray_leaf_spot
+  decision: ambiguous
+  reason: Gray leaf spot outside specified subtypes
+  category: ''
+- dataset: corn
+  crop: corn
+  label: Bacterial Leaf Streak
+  decision: exclude
+  reason: Unrelated condition or fruit rather than leaf
+  category: ''
+- dataset: corn
+  crop: corn
+  label: Maize Chlorotic Mottle Virus
+  decision: exclude
+  reason: Unrelated condition or fruit rather than leaf
+  category: ''
+- dataset: tomato
+  crop: tomato
+  label: Bushy Stunt Virus
+  decision: exclude
+  reason: Unrelated condition or fruit rather than leaf
+  category: ''
+- dataset: tomato
+  crop: tomato
+  label: Early Blight Leaf
+  decision: include
+  reason: Explicit release label. Cohort restrictions apply separately.
+  category: Blight
+- dataset: tomato
+  crop: tomato
+  label: Healthy Fruits
+  decision: exclude
+  reason: Unrelated condition or fruit rather than leaf
+  category: ''
+- dataset: tomato
+  crop: tomato
+  label: Healthy Leaf
+  decision: include
+  reason: Explicit release label. Cohort restrictions apply separately.
+  category: Healthy
+- dataset: tomato
+  crop: tomato
+  label: Late Blight leaf
+  decision: include
+  reason: Explicit release label. Cohort restrictions apply separately.
+  category: Blight
+- dataset: tomato
+  crop: tomato
+  label: Leaf Curl Virus
+  decision: exclude
+  reason: Unrelated condition or fruit rather than leaf
+  category: ''
+- dataset: tomato
+  crop: tomato
+  label: Target Spot Fruits
+  decision: exclude
+  reason: Unrelated condition or fruit rather than leaf
+  category: ''
+- dataset: pumpkin
+  crop: pumpkin
+  label: Bacterial Leaf Spot
+  decision: include
+  reason: Explicit release label. Cohort restrictions apply separately.
+  category: Spot
+- dataset: pumpkin
+  crop: pumpkin
+  label: Mosaic Virus
+  decision: exclude
+  reason: Unrelated condition or fruit rather than leaf
+  category: ''
+- dataset: pumpkin
+  crop: pumpkin
+  label: Healthy Leaf
+  decision: include
+  reason: Explicit release label. Cohort restrictions apply separately.
+  category: Healthy
+- dataset: pumpkin
+  crop: pumpkin
+  label: Downy Mildew
+  decision: include
+  reason: Explicit release label. Cohort restrictions apply separately.
+  category: Mildew
+- dataset: pumpkin
+  crop: pumpkin
+  label: Powdery Mildew
+  decision: include
+  reason: Explicit release label. Cohort restrictions apply separately.
+  category: Mildew
+- dataset: pakistan
+  crop: tomato
+  label: Tomato_Early_Blight
+  decision: include
+  reason: Explicit release label. Cohort restrictions apply separately.
+  category: Blight
+- dataset: pakistan
+  crop: tomato
+  label: Tomato_Early_blight_leaf
+  decision: include
+  reason: Explicit release label. Cohort restrictions apply separately.
+  category: Blight
+- dataset: pakistan
+  crop: tomato
+  label: Tomato_Healthy
+  decision: include
+  reason: Explicit release label. Cohort restrictions apply separately.
+  category: Healthy
+- dataset: pakistan
+  crop: tomato
+  label: Tomato_Healthy_leaf
+  decision: include
+  reason: Explicit release label. Cohort restrictions apply separately.
+  category: Healthy
+- dataset: pakistan
+  crop: tomato
+  label: Tomato_Septoria_leaf_spot
+  decision: include
+  reason: Explicit release label. Cohort restrictions apply separately.
+  category: Spot
+- dataset: pakistan
+  crop: tomato
+  label: Tomato_septora_leaf_spot
+  decision: include
+  reason: Explicit release label. Cohort restrictions apply separately.
+  category: Spot
+- dataset: pakistan
+  crop: tomato
+  label: Tomato_leaf_late_blight
+  decision: include
+  reason: Explicit release label. Cohort restrictions apply separately.
+  category: Blight
+- dataset: pakistan
+  crop: tomato
+  label: Tomato_leaf_yellow_curl_virus
+  decision: exclude
+  reason: Unrelated condition or fruit rather than leaf
+  category: ''
+- dataset: pakistan
+  crop: tomato
+  label: Tomato_mold_leaf
+  decision: exclude
+  reason: Unrelated condition or fruit rather than leaf
+  category: ''
+- dataset: wheat
+  crop: wheat
+  label: diseased
+  decision: include
+  reason: WheatLeafRust experimental control or disease arm, masked and excluded
+  category: Rust
+- dataset: wheat
+  crop: wheat
+  label: control
+  decision: include
+  reason: WheatLeafRust experimental control or disease arm, masked and excluded
+  category: Healthy
+- dataset: potato
+  crop: potato
+  label: Healthy
+  decision: include
+  reason: Explicit release label. Cohort restrictions apply separately.
+  category: Healthy
+- dataset: potato
+  crop: potato
+  label: Fungal Late Blight
+  decision: include
+  reason: Explicit release label. Cohort restrictions apply separately.
+  category: Blight
+- dataset: potato
+  crop: potato
+  label: Bacterial Soft Rot
+  decision: exclude
+  reason: Unrelated condition or fruit rather than leaf
+  category: ''
+- dataset: potato
+  crop: potato
+  label: Viral Leaf Roll
+  decision: exclude
+  reason: Unrelated condition or fruit rather than leaf
+  category: ''
+- dataset: potato
+  crop: potato
+  label: Viral PVX
+  decision: exclude
+  reason: Unrelated condition or fruit rather than leaf
+  category: ''
+- dataset: potato
+  crop: potato
+  label: Viral PVY
+  decision: exclude
+  reason: Unrelated condition or fruit rather than leaf
+  category: ''

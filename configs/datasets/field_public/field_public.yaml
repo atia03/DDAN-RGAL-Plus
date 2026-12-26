@@ -1,0 +1,228 @@
+nazirpur:
+  publication: https://doi.org/10.17632/74zvtzx9pr.1
+  source: https://data.mendeley.com/datasets/74zvtzx9pr/1
+  license: CC BY 4.0
+  authors: Puja Bapari, Md Zinnahtur Rahman Zitu, Mst Ummehani
+  conditions: Nazirpur, Pirojpur, Bangladesh, natural field scenes
+  limitations: Author-cropped tomato photographs. No augmentation reported. Adaptation
+    only.
+  article: Original dataset publication verified. Separate journal article not established.
+  archive: datasets/metadata/field_public/nazirpur.rar
+  archive_sha256: a8bdcfa949fad6292f0a81dad44eaba660c76a749f56b73cf8b12c6b649d0286
+  hash_basis: Publisher SHA256
+  archive_bytes: 777648174
+  files: 1007
+  augmentation_flagged: 0
+  unflagged: 1007
+  eligible: 404
+  labels:
+  - Bacterial_Spot
+  - Blight_Leaf
+  - Disease_Free
+  - Fusarium_Wilt
+  - Leaf_Curl
+  - Mosaic_Virus
+  - Septoria_Leaf_Spot
+  - Shot_Hole_Disease
+  - Yellow_Leaf
+  partitions:
+    excluded: 603
+    target_adaptation: 404
+  crop_groups:
+  - tomato
+corn:
+  publication: https://doi.org/10.17632/vy629dngm8.1
+  source: https://data.mendeley.com/datasets/vy629dngm8/1
+  license: CC BY 4.0
+  authors: MD Hasan Ahmad
+  conditions: Gurudaspur farms, Natore, Bangladesh, multiple seasons
+  limitations: Original-size class counts. Publication discusses augmentation. No
+    distinct augmented subtree in archive.
+  article: Original dataset publication verified. Separate journal article not established.
+  archive: datasets/metadata/field_public/corn.zip
+  archive_sha256: 575628df92e69c169fa82c8506253d7d5886a8931605bf765f0e2577022dc479
+  hash_basis: Publisher SHA256
+  archive_bytes: 4599036050
+  files: 2943
+  augmentation_flagged: 0
+  unflagged: 2943
+  eligible: 731
+  labels:
+  - Bacterial Leaf Streak
+  - Common_rust
+  - Gray_leaf_spot
+  - Healthy
+  - Maize Chlorotic Mottle Virus
+  partitions:
+    excluded: 2212
+    field_test: 731
+  crop_groups:
+  - corn
+tomato:
+  publication: https://doi.org/10.17632/swtt5wy2pr.1
+  source: https://data.mendeley.com/datasets/swtt5wy2pr/1
+  license: CC BY 4.0
+  authors: Foysal Sheikh, Md Abdul Bakii, Nishat Sultana Raki, Mosa Nadia Sultana
+    Pria, Shahnaj Parvin, Mafiul Hasan Matin
+  conditions: Tomato field photos, exact farm identifiers unverified
+  limitations: Authors' resized release only. Fruit and virus folders excluded. Capture
+    independence unknown.
+  article: Original dataset publication verified. Separate journal article not established.
+  archive: datasets/metadata/field_public/tomato.zip
+  archive_sha256: 95e590a44dbd5b6526db337004e6f46adc4c05b98ab26ee343197b3a16733576
+  hash_basis: Publisher SHA256
+  archive_bytes: 840171626
+  files: 3500
+  augmentation_flagged: 0
+  unflagged: 3500
+  eligible: 1489
+  labels:
+  - Bushy Stunt Virus
+  - Early Blight Leaf
+  - Healthy Fruits
+  - Healthy Leaf
+  - Late Blight leaf
+  - Leaf Curl Virus
+  - Target Spot Fruits
+  partitions:
+    excluded: 2011
+    field_test: 1489
+  crop_groups:
+  - tomato
+pumpkin:
+  publication: https://doi.org/10.17632/4xcm6y3dns.1
+  source: https://data.mendeley.com/datasets/4xcm6y3dns/1
+  license: CC BY 4.0
+  authors: Md Osman Goni Khan, Md Rifat Khan, Mr. Rahmatul Kabir Rasel Sarkar
+  conditions: Gobindapur, Faridganj, Chandpur, Bangladesh. Mobile phones under sunlight
+    and artificial lighting
+  limitations: Original subtree only. No use of augmented derivatives.
+  article: Original dataset publication verified. Separate journal article not established.
+  archive: datasets/metadata/field_public/pumpkin.zip
+  archive_sha256: 6b994f943c14501efd2356c74e3afb84cc6fcffb331c32622507849365662a9f
+  hash_basis: Publisher SHA256
+  archive_bytes: 328845454
+  files: 11936
+  augmentation_flagged: 10444
+  unflagged: 1492
+  eligible: 992
+  labels:
+  - Bacterial Leaf Spot
+  - Downy Mildew
+  - Healthy Leaf
+  - Mosaic Virus
+  - Powdery Mildew
+  partitions:
+    excluded: 10944
+    field_test: 992
+  crop_groups:
+  - pumpkin
+wheat:
+  publication: https://doi.org/10.17632/th422bg4yd.1
+  source: https://data.mendeley.com/datasets/th422bg4yd/1
+  license: CC BY 4.0
+  authors: Sunny Arya, Biswabiplab Singh
+  conditions: IARI field trial, 2019-20, booting stage, Sony IMX363
+  limitations: Leaf rust subset is background-masked. Archive only.
+  article: Original dataset publication verified. Separate journal article not established.
+  archive: datasets/metadata/field_public/wheat.zip
+  archive_sha256: 1ad34f9e57d3510d81646cb027aaf5e72db0978d2278b25ca91819a6df9409bb
+  hash_basis: Publisher SHA256
+  archive_bytes: 253660637
+  files: 859
+  augmentation_flagged: 0
+  unflagged: 859
+  eligible: 0
+  labels:
+  - control
+  - diseased
+  partitions:
+    excluded: 859
+  crop_groups:
+  - wheat
+potato:
+  publication: https://doi.org/10.17632/d5b3fzpw3g.1
+  source: https://data.mendeley.com/datasets/d5b3fzpw3g/1
+  license: CC BY 4.0
+  authors: Ayesha Banu, Kaushik Deb
+  conditions: BARI, Khulshi, Chattogram, Bangladesh, natural lighting, iPhone 15
+  limitations: Archive contains 84 orig_ files versus 804 stated. Only explicit originals
+    considered for adaptation.
+  article: Original dataset publication verified. Separate journal article not established.
+  archive: datasets/metadata/field_public/potato.zip
+  archive_sha256: 549c7f3343422fa2b77b6fb2c5009a52215aa00626b2646435ba19f4826f8192
+  hash_basis: Publisher SHA256
+  archive_bytes: 38393565
+  files: 2351
+  augmentation_flagged: 2267
+  unflagged: 84
+  eligible: 24
+  labels:
+  - Bacterial Soft Rot
+  - Fungal Late Blight
+  - Healthy
+  - Viral Leaf Roll
+  - Viral PVX
+  - Viral PVY
+  partitions:
+    excluded: 2327
+    target_adaptation: 24
+  crop_groups:
+  - potato
+pakistan:
+  publication: https://doi.org/10.17632/3mbnb82mxd.2
+  source: https://data.mendeley.com/datasets/3mbnb82mxd/2
+  license: CC BY 4.0
+  authors: Mohammad Naeem Malik, Syed Hashir Ali, Hamid Ali
+  conditions: Reported Pakistan smartphone field photographs. 290 of 830 raw files
+    match PlantDoc by SHA-256. Field independence cannot be established.
+  limitations: Raw and augmented trees audited. Entire release quarantined pending
+    provenance review.
+  article: Original dataset publication verified. Separate journal article not established.
+  archive: datasets/metadata/field_public/pakistan.zip
+  archive_sha256: 2a2b36a8f972337f6d0e95e436835e55ffee5291fa07277157b40f0441f42f50
+  hash_basis: Publisher SHA256
+  archive_bytes: 726457628
+  files: 8030
+  augmentation_flagged: 7200
+  unflagged: 830
+  eligible: 0
+  labels:
+  - Tomato_Early_Blight
+  - Tomato_Early_blight_leaf
+  - Tomato_Healthy
+  - Tomato_Healthy_leaf
+  - Tomato_Septoria_leaf_spot
+  - Tomato_leaf_late_blight
+  - Tomato_leaf_yellow_curl_virus
+  - Tomato_mold_leaf
+  - Tomato_septora_leaf_spot
+  partitions:
+    excluded: 8030
+  crop_groups:
+  - tomato
+cucumber:
+  publication: https://doi.org/10.17632/mb3vnhpk8z.1
+  source: https://data.mendeley.com/datasets/mb3vnhpk8z/1
+  license: CC BY 4.0
+  authors: Batyrkhan Omarov, Sayat Ibrayev, Nurbibi Imanbayeva, Indira Belgitayeva
+  conditions: Orchard cultivation scenes, illumination variation and occlusion
+  limitations: Only explicitly healthy folder used. No disease inference from box
+    labels. Video frames or related views possible.
+  article: Original dataset publication verified. Separate journal article not established.
+  archive: datasets/metadata/field_public/cucumber.zip
+  archive_sha256: 37ad913aa7bfd9e5e469f408f83c2128239138a803ad40cdd35131062b1ad294
+  hash_basis: Local SHA256 with ZIP CRC and release byte length
+  archive_bytes: 785502054
+  files: 500
+  augmentation_flagged: 0
+  unflagged: 500
+  eligible: 244
+  labels:
+  - Healthy leaves
+  - Leaves with disease
+  partitions:
+    excluded: 256
+    target_validation: 244
+  crop_groups:
+  - cucumber

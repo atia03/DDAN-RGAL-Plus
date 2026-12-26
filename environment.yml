@@ -1,0 +1,7 @@
+name: ddan_rgal
+channels: [defaults]
+dependencies:
+  - python=3.10.22
+  - pip
+  - pip:
+      - -r requirements-lock.txt
